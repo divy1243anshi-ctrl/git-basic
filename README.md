@@ -13,3 +13,4 @@ fix it
 <br> 5 learn load program.
 <br> 6 git hub is very useful skill.
 <br> 7 manage program.
+learn how to add code.
